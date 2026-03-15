@@ -39,6 +39,14 @@ install.packages(c("readr", "dplyr", "ggplot2", "patchwork", "testthat", "ggrepe
 
 If `patchwork` is unavailable, the workflow falls back to base `grid` for overview-page assembly.
 
+## Git LFS
+
+This repository tracks bundled metadata TSV files with Git LFS. Before cloning or immediately after cloning, make sure `git-lfs` is installed and initialized:
+
+```bash
+git lfs install
+```
+
 ## CLI usage
 
 Default CLI run on bundled RPE1 data:
