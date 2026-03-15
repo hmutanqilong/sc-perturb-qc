@@ -1,0 +1,16 @@
+patchwork_available	TRUE
+cells	244493
+gem_groups	56
+sgID_AB	2468
+perturbation_targets	2202
+feature_genes_in_matrix	8469
+layer_cell_status	completed
+layer_cell_reason	
+layer_gem_group_status	completed
+layer_gem_group_reason	
+layer_guide_status	completed
+layer_guide_reason	
+layer_target_status	completed
+layer_target_reason	
+layer_feature_gene_status	completed
+layer_feature_gene_reason	

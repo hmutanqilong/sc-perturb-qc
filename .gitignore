@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
